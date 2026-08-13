@@ -3,11 +3,29 @@
 ## Start the editor
  - `CrookedEditor <filename>`
 
-## Commands
+## Modes
+ - `Normal Mode` - move around the file, save file, undo/redo
+ - `Insert Mode` - edit the file
 
- - `ctrl-w` - save
- - `ctrl-x` - quit
- - `arrow-keys` - move cursor around the document
- - `enter` - new line
- - `backspace` - delete
- 
+## Commands
+[Normal Mode]
+ - `j` - move cursor down
+ - `k` - move cursor up
+ - `J` - move cursor down 10 lines
+ - `K` - move cursor up 10 lines
+ - `h` - move cursor left
+ - `l` - move cursor right
+ - `i` - enter insert mode
+ - `o` - new line & enter insert mode
+ - `u` - undo
+ - `r` - redo
+ - `:w` - save file
+ - `:q` - quit editor
+ - `:wq` - save and quit editor
+
+[Insert Mode]
+ - `esc` - enter normal mode
+ - `CTRL + j` - move cursor down
+ - `CTRL + k` - move cursor up
+ - `CTRL + h` - move cursor left
+ - `CTRL + l` - move cursor right
