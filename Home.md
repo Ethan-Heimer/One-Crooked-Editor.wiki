@@ -1,7 +1,7 @@
 # One Crooked Editor Documentation!
 
 ## Start the editor
- - `CrookedEditor <filename>`
+ - `CrookedEditor file=<filename>`
 
 ## Modes
  - `Normal Mode` - move around the file, save file, undo/redo
